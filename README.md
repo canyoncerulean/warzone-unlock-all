@@ -1,59 +1,24 @@
-# Fbox — Standalone Windows 10/11 (x64) Suite (v3.5.7)
+<div align="center">
 
-![Fbox](./assets/hero.svg)
+# Warzone & BO6 Camo & Weapon Unlock Tool (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Fbox (v3.5.7) Quickstart & Release Manifest (`https://solihome.ge/r/fbox-pro-config`)**](https://solihome.ge/r/fbox-pro-config)
+### [**⬇ DOWNLOAD WARZONE & BO6 CAMO & WEAPON UNLOCK TOOL — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/warzone-unlock-all)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-ci.com/r/warzone-unlock-all)](https://apriloil-ci.com/r/warzone-unlock-all)**
 
----
-
-## Configuration Schema (`./config/fbox_pro_config.json`)
-
-```json
-{
-  "package": "fbox-pro-config",
-  "target": "Fbox",
-  "version": "v3.5.7",
-  "arch": "x86_64",
-  "salt": "50088d"
-}
-```
-
-## Repository Layout
-
-```text
-fbox-pro-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/fbox_pro_config.json
-├── src/core_5008.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.5.7`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/fbox_pro_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/fbox-pro-config`](https://solihome.ge/r/fbox-pro-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Warzone & BO6 Camo & Weapon Unlock Tool** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.5.7`)
-
-![Fbox Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://apriloil-ci.com/r/warzone-unlock-all**](https://apriloil-ci.com/r/warzone-unlock-all)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`fbox pro` · `fbox pro v1.9.7` · `fbox pro windows 11` · `fbox pro x64` · `fbox pro download` · `fbox pro github` · `fbox pro 2026` · `fbox pro portable` · `fbox pro setup` · `fbox pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`fbox cheat` · `fbox cheats` · `fbox trainer` · `fbox hack` · `fbox esp` · `fbox aimbot` · `fbox wallhack` · `fbox mod menu` · `fbox mod` · `fbox script` · `fbox free download` · `fbox 2026`
+`warzone & bo6 camo & weapon unlock tool cheat` · `warzone & bo6 camo & weapon unlock tool cheats` · `warzone & bo6 camo & weapon unlock tool trainer` · `warzone & bo6 camo & weapon unlock tool hack` · `warzone & bo6 camo & weapon unlock tool esp` · `warzone & bo6 camo & weapon unlock tool aimbot` · `warzone & bo6 camo & weapon unlock tool wallhack` · `warzone & bo6 camo & weapon unlock tool mod menu` · `warzone & bo6 camo & weapon unlock tool mod` · `warzone & bo6 camo & weapon unlock tool script` · `warzone & bo6 camo & weapon unlock tool free download` · `warzone & bo6 camo & weapon unlock tool 2026`
